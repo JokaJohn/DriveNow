@@ -117,32 +117,5 @@
             </div>
         </section>
     </main>
-
-    <!-- SIMPLE FILTER SCRIPT -->
-    <script>
-        function filterCars(category) {
-            let cars = document.querySelectorAll(".car-card");
-            cars.forEach((car) => {
-                if (category === "all" || car.dataset.category === category) {
-                    car.style.display = "block";
-                } else {
-                    car.style.display = "none";
-                }
-            });
-        }
-
-        document
-            .getElementById("searchInput")
-            .addEventListener("input", function () {
-                let value = this.value.toLowerCase();
-                let cars = document.querySelectorAll(".car-card");
-
-                cars.forEach((car) => {
-                    let name = car.querySelector("h3").innerText.toLowerCase();
-                    car.style.display = name.includes(value) ? "block" : "none";
-                });
-            });
-    </script>
 </body>
-
 </html>
